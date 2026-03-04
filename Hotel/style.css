@@ -90,8 +90,8 @@ h1{
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 10px;
 }
-.grid-item{
-    color: black;
+.grid-item{ 
+    color: black; /* for items */
     background-color: rgb(185, 245, 6);
     height: 150px;
     width: 100px;
